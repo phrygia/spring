@@ -1,0 +1,18 @@
+spring:
+  application: 
+    name: board
+  datasource:
+    url: jdbc:oracle:thin:@127.0.0.1:1521/XEPDB1
+    driver-class-name: oracle.jdbc.driver.OracleDriver
+    username: KH
+    password: kh
+server:
+  port: 8000
+mybatis:
+  configuration:
+    jdbc-type-for-null: NULL
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+jwt:
+  secret: u+vHSlEZT3qfmIBU7SSigAsuSKv3Z5WpI12CmfpKg3s=
